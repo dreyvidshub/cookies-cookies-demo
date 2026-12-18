@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Galleta">
+  <defs>
+    <mask id="cookie-bite">
+      <rect width="64" height="64" fill="#fff"/>
+      <circle cx="58" cy="14" r="10" fill="#000"/>
+      <circle cx="50" cy="23" r="5" fill="#000"/>
+      <circle cx="61" cy="28" r="4" fill="#000"/>
+    </mask>
+  </defs>
+  <g mask="url(#cookie-bite)">
+    <circle cx="30" cy="34" r="25" fill="#BF7C3D"/>
+    <circle cx="30" cy="33" r="23.5" fill="#E7AB61"/>
+    <path d="M14.5 26C19 17.5 26.5 13.5 36 13.5" fill="none" stroke="#F6D095" stroke-width="3" stroke-linecap="round" opacity=".9"/>
+    <g fill="#4B2118">
+      <ellipse cx="24" cy="24" rx="3.7" ry="3.1" transform="rotate(-18 24 24)"/>
+      <ellipse cx="37" cy="27" rx="3.2" ry="3.8" transform="rotate(24 37 27)"/>
+      <ellipse cx="44" cy="40" rx="3.4" ry="3" transform="rotate(-10 44 40)"/>
+      <ellipse cx="28" cy="44" rx="3.6" ry="3.1" transform="rotate(10 28 44)"/>
+      <ellipse cx="34" cy="34" rx="2.4" ry="2.8" transform="rotate(20 34 34)"/>
+      <ellipse cx="19" cy="35" rx="2.3" ry="2" transform="rotate(-30 19 35)"/>
+    </g>
+    <g fill="#7B472B" opacity=".9">
+      <circle cx="23" cy="23" r=".8"/>
+      <circle cx="36" cy="26" r=".7"/>
+      <circle cx="43" cy="39" r=".8"/>
+      <circle cx="27" cy="43" r=".7"/>
+    </g>
+    <g fill="#C48B52">
+      <circle cx="17" cy="28" r="1.1"/>
+      <circle cx="40" cy="49" r="1.2"/>
+      <circle cx="47" cy="31" r="1"/>
+      <circle cx="23" cy="51" r="1.1"/>
+      <circle cx="34" cy="17" r="1"/>
+    </g>
+  </g>
+</svg>

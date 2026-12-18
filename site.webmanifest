@@ -1,0 +1,23 @@
+{
+  "name": "Cookies_cookies — Galletas artesanales",
+  "short_name": "Cookies_cookies",
+  "description": "Galletas artesanales hechas con amor en Santa Cruz de la Sierra.",
+  "lang": "es-BO",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FFF6E8",
+  "theme_color": "#C52159",
+  "icons": [
+    {
+      "src": "assets/img/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/img/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
